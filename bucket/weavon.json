@@ -1,0 +1,30 @@
+{
+    "version": "0.1.0",
+    "description": "Convert documents between formats, compatible with Pandoc 3.13",
+    "homepage": "https://weavon.github.io/weavon/",
+    "license": "MIT|Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/weavon/weavon/releases/download/v0.1.0/weavon-v0.1.0-x86_64-pc-windows-msvc.zip",
+            "hash": "8da7eb16df24a6bd50930c8b1a87e5bf765699181cb9d6db9b9a9cf87377baa4",
+            "extract_dir": "weavon-v0.1.0-x86_64-pc-windows-msvc"
+        }
+    },
+    "bin": [
+        "weavon.exe"
+    ],
+    "checkver": {
+        "github": "https://github.com/weavon/weavon"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/weavon/weavon/releases/download/v$version/weavon-v$version-x86_64-pc-windows-msvc.zip",
+                "hash": {
+                    "url": "$url.sha256"
+                },
+                "extract_dir": "weavon-v$version-x86_64-pc-windows-msvc"
+            }
+        }
+    }
+}
